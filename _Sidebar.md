@@ -1,5 +1,5 @@
 How To​s
 ===============
 
-- [[How to bootstrap an Azure Linux node with VSTS build agent]] 
-- [[How to bootstrap an Azure Windows node with VSTS build agent]] 
+- [[How to bootstrap a Windows VSTS build node using Chef in Azure]] 
+- [[How to bootstrap a Linux VSTS build node using Chef in Azure]] 
