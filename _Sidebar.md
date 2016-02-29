@@ -1,4 +1,4 @@
-Examples
+How To​s
 ===============
 
 - [[How to bootstrap an Azure Linux node with VSTS build agent]] 
