@@ -1,4 +1,4 @@
-First of all setup your environment follow next instruction https://github.com/Microsoft/vsts-build-agent-cookbook/wiki/Chef-development-environment-and-VSTS-account-setup 
+First of all setup your environment by following next instruction https://github.com/Microsoft/vsts-build-agent-cookbook/wiki/Chef-development-environment-and-VSTS-account-setup 
 
 When your environment is ready you need to create a new cookbook which will install build tools and a VSTS build agent. You can use [example cookbook](https://github.com/ivadim/windows-build-server-cookbook) as a reference.
 ``` git clone https://github.com/ivadim/windows-build-server-cookbook ```
